@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Garden Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-area">
+        <div id="board">
+            <div class="grid-overlay" id="plants">
+                <div class="carrot" style="grid-column: 3 / 6; grid-row: 1;"></div>
+            </div>
+            <div class="grid-overlay" id="garden">
+                <div id="water"></div>
+            </div>
+        </div>
+
+        <div id="editor">
+            <h2>Level 1: Water the Carrots</h2>
+            <p>Use <code>grid-column-start</code> or <code>grid-column</code> to move the water to the carrots.</p>
+            <div class="code-box">
+                <pre>#garden {
+  display: grid;
+  grid-template-columns: repeat(5, 20%);
+  grid-template-rows: repeat(5, 20%);
+}</pre>
+                <div class="input-area">
+                    <pre>#water {</pre>
+                    <textarea id="code-input" autofocus spellcheck="false"></textarea>
+                    <pre>}</pre>
+                </div>
+                <button id="next-btn">Check Solution</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
